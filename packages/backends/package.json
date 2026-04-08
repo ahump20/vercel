@@ -57,7 +57,7 @@
     "@types/node": "22",
     "@vercel/build-utils": "12.2.4",
     "execa": "3.2.0",
-    "hono": "4.10.1",
+    "hono": "4.12.12",
     "jest-junit": "16.0.0",
     "tsdown": "0.15.6",
     "vite": "^5.1.6",
